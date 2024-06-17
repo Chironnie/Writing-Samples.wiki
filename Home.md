@@ -8,7 +8,7 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![An image of a bird. ](
+
 
 ## Heading 2
 
