@@ -8,13 +8,14 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-
+![An image of a bird. ](https://github.com/Chironnie/Writing-Samples/blob/main/Wiki%20Bird.jpeg)
 
 ## Heading 2
 
 
 ### Heading 3
 
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
 Welcome to the Writing-Samples wiki!
+
+[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
